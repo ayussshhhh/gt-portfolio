@@ -12,3 +12,5 @@ development.md
 
 # Local scratch
 *.log
+reference/*
+!reference/helloabdullah/
