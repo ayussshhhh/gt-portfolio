@@ -1,0 +1,14 @@
+# Private source material: never publish
+reference-docs/
+*.docx
+*.pdf
+profile.md
+development.md
+
+# OS and editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local scratch
+*.log

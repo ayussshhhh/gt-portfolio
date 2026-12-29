@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>
+    // Apply saved theme before paint. Light is the default.
+    (function () {
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+      
+    })();
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Georgy Thomas · Content Strategist & Creative Director</title>
+  <meta name="description" content="Georgy Thomas: content strategy, creative direction, growth and lifecycle marketing. Retention, AI voice calling, school acquisition, newsletters and educational products at National Finance Olympiad.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading Georgy Thomas">
+    <div class="preloader-inner">
+      <svg class="loader-svg" viewBox="0 0 96 96" aria-hidden="true">
+        <polygon class="face face-1" points="48,12 80,30 48,48 16,30"/>
+        <polygon class="face face-2" points="16,30 48,48 48,84 16,66"/>
+        <polygon class="face face-3" points="48,48 80,30 80,66 48,84"/>
+        <circle class="core" cx="48" cy="48" r="4"/>
+      </svg>
+      <div class="preloader-name">Georgy Thomas</div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Georgy Thomas</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#growth">Growth</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="wave" aria-hidden="true">👋</span> Hello, I'm</span>
+          <h1 class="display hero-name">Georgy Thomas</h1>
+          <p class="title">Content strategist and creative director, with a growth and lifecycle edge.</p>
+          <p class="lede">I have owned retention on WhatsApp and email, an AI voice calling agent, cold-email school acquisition, a weekly newsletter and educational products at National Finance Olympiad (NFO). I work as the content and marketing point of contact between the Founder's Office, design, academic, data and tech teams, interns, agencies and partners, and I run projects end to end: strategy, setup, execution, review and approval, tracking, reporting and iteration.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#projects">See my work</a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+          <p class="status"><span class="pulse-dot" aria-hidden="true"></span> Open to growth, content and product roles</p>
+        </div>
+
+        <!-- Hero illustration: three SVG scenes crossfade -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-stage">
+            <!-- Scene 1: growth line draws itself -->
+            <svg class="scene scene-1" viewBox="0 0 400 300">
+              <rect x="20" y="20" width="360" height="260" rx="24" class="fill-card"/>
+              <g class="grid-lines"><line x1="50" y1="80" x2="370" y2="80"/><line x1="50" y1="140" x2="370" y2="140"/><line x1="50" y1="200" x2="370" y2="200"/></g>
+              <path class="draw-line" pathLength="100" d="M50 230 C 110 220, 140 180, 180 170 S 260 120, 300 100 S 350 70, 370 60" fill="none" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+              <circle class="ping" cx="370" cy="60" r="7" fill="#F97316"/>
+              <text x="50" y="58" class="svg-label">Retention · 2025 cohort</text>
+            </svg>
+            <!-- Scene 2: a call with ringing waves -->
+            <svg class="scene scene-2" viewBox="0 0 400 300">
+              <rect x="20" y="20" width="360" height="260" rx="24" class="fill-card"/>
+              <g class="ring-wave"><ellipse cx="200" cy="205" rx="60" ry="34.6" fill="none" stroke="#F97316" stroke-width="2"/><ellipse cx="200" cy="205" rx="60" ry="34.6" fill="none" stroke="#F97316" stroke-width="2"/></g>
+              <g class="phone-ring" fill="none" stroke-linejoin="round" stroke-linecap="round"><path class="svg-stroke" d="M174 100L226 130V210L174 180Z M174 100L167.1 104V184L174 180 M167.1 104L219.1 134L226 130"/><path d="M190 181L210 192.5" stroke="#F97316" stroke-width="2"/></g>
+              <text x="200" y="250" text-anchor="middle" class="svg-label">Neha · connected conversation</text>
+            </svg>
+            <!-- Scene 3: a line of copy being written -->
+            <svg class="scene scene-3" viewBox="0 0 400 300">
+              <rect x="20" y="20" width="360" height="260" rx="24" class="fill-card"/>
+              <rect x="50" y="60" width="200" height="12" rx="6" class="fill-soft"/>
+              <path class="write-line" pathLength="100" d="M50 120 H330" fill="none" stroke="#EC4899" stroke-width="10" stroke-linecap="round"/>
+              <path class="write-line w2" pathLength="100" d="M50 160 H280" fill="none" stroke="#EC4899" stroke-width="10" stroke-linecap="round" opacity=".6"/>
+              <path class="write-line w3" pathLength="100" d="M50 200 H310" fill="none" stroke="#EC4899" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+              <g class="pen" fill="none" stroke-linejoin="round" stroke-linecap="round"><path class="svg-stroke" d="M318 36L324.9 40L277.3 67.5L260.9 73L270.4 63.5Z M270.4 63.5L277.3 67.5"/><path d="M270.4 63.5L260.9 73L277.3 67.5" stroke="#F97316" stroke-width="2"/></g>
+              <text x="50" y="260" class="svg-label">Newsletter · 21 campaigns</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee of expertise -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Content strategy</span><span>Creative direction</span><span>Lifecycle &amp; retention</span><span>AI-led calling</span><span>Growth &amp; acquisition</span><span>Newsletters</span><span>Educational products</span><span>Partnerships</span>
+          <span>Content strategy</span><span>Creative direction</span><span>Lifecycle &amp; retention</span><span>AI-led calling</span><span>Growth &amp; acquisition</span><span>Newsletters</span><span>Educational products</span><span>Partnerships</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES / EXPERTISE -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">What I do</span>
+          <h2 class="display" id="services-title">Expertise across strategy and execution</h2>
+          <p class="section-sub">Each area below is backed by programmes I ran, with the numbers in the Growth section.</p>
+        </header>
+        <div class="service-grid">
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><path class="svg-stroke" d="M40 38L57.32 48L40 58L22.68 48Z M22.68 48V52L40 62L57.32 52V48"/><path class="svg-stroke" d="M40 30L57.32 40L40 50L22.68 40Z M22.68 40V44L40 54L57.32 44V40"/><path class="svg-stroke" d="M40 22L57.32 32L40 42L22.68 32Z M22.68 32V36L40 46L57.32 36V32"/><path class="draw" pathLength="100" d="M32 30L44 37" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Content strategy</h3>
+            <p>Editorial plans, newsletters and website content, from brief through review and approval.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><path class="svg-stroke" d="M32 22L58 37V65L32 50Z M36 53V66 M54 62V76"/><path class="orbit" d="M39 34.5L49.4 40.5V52.5L39 46.5Z" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Creative direction</h3>
+            <p>Concepts, scripts and creative approvals, including liaison with two external Meta ad agencies.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><path class="bar b1 svg-stroke" d="M25 48L33.66 53V63L25 68L16.34 63V53Z M16.34 53L25 58L33.66 53 M25 58V68"/><path class="bar b2 svg-stroke" d="M38.9 30L47.56 35V55L38.9 60L30.24 55V35Z M30.24 35L38.9 40L47.56 35 M38.9 40V60"/><path class="bar b3" d="M52.8 12L61.46 17V47L52.8 52L44.14 47V17Z M44.14 17L52.8 22L61.46 17 M52.8 22V52" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Lifecycle &amp; retention</h3>
+            <p>Segmented email and WhatsApp campaigns in WebEngage, measured by cohort and by ROAS.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><ellipse class="svg-stroke" cx="40" cy="22" rx="26" ry="15"/><path class="svg-stroke draw" pathLength="100" d="M14 22L34 50V64 M66 22L46 50V64 M34 64A6 3.46 0 0 0 46 64"/><circle class="drop" cx="40" cy="40" r="4" fill="#F97316"/></svg>
+            <h3>Growth &amp; acquisition</h3>
+            <p>Cold-email school acquisition on Instantly, from list cleaning to registrations and reporting.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><path class="svg-stroke" d="M12.7 44L47.3 24L68.1 36L33.5 56Z M30 34L50.8 46 M12.7 44V48L33.5 60L68.1 40V36 M33.5 56V60 M38 31L50 38"/><path class="page page-1" d="M23 46L33 52" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Educational products</h3>
+            <p>Guidebooks for Grades 5–12 and 1–4, a Hindi edition, and recorded sessions for students.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <svg class="svc-icon" viewBox="0 0 80 80" aria-hidden="true"><path class="svg-stroke" d="M40 16L57.32 26V50L40 60L22.68 50V26Z M22.68 26L40 36L57.32 26 M40 36V60 M27 52.6L22 64L34.6 57.4"/><circle class="typing t1" cx="44.3" cy="45.5" r="2" fill="#F97316"/><circle class="typing t2" cx="48.7" cy="43" r="2" fill="#F97316"/><circle class="typing t3" cx="53" cy="40.5" r="2" fill="#F97316"/></svg>
+            <h3>AI-led calling</h3>
+            <p>Conversational flows, call classification and human follow-up for retention on Ringg.AI.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GROWTH -->
+    <section class="section section-tint" id="growth" aria-labelledby="growth-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Growth work</span>
+          <h2 class="display" id="growth-title">The numbers behind the programmes</h2>
+          <p class="section-sub">Figures are as recorded in the source documents. ROAS is blended unless noted.</p>
+        </header>
+
+        <div class="growth-grid">
+
+          <!-- ROAS by cohort, bars grow in -->
+          <figure class="card chart-card reveal">
+            <figcaption class="chart-title">Retention ROAS by cohort</figcaption>
+            <svg class="bar-chart" viewBox="0 0 360 220" role="img" aria-label="Blended ROAS: 2024 1.70x, 2025 3.61x, both cohorts 2.96x">
+              <line x1="30" y1="190" x2="340" y2="190" class="svg-axis"/>
+              <rect class="grow-bar" style="--h:70px" x="60" y="120" width="60" height="70" rx="10" fill="#94A3B8"/>
+              <rect class="grow-bar" style="--h:148px" x="150" y="42" width="60" height="148" rx="10" fill="#F97316"/>
+              <rect class="grow-bar" style="--h:121px" x="240" y="69" width="60" height="121" rx="10" fill="#6366F1"/>
+              <text x="90" y="210" text-anchor="middle" class="svg-label">2024 · 1.70x</text>
+              <text x="180" y="210" text-anchor="middle" class="svg-label">2025 · 3.61x</text>
+              <text x="270" y="210" text-anchor="middle" class="svg-label">Both · 2.96x</text>
+            </svg>
+          </figure>
+
+          <!-- Retention ring -->
+          <figure class="card ring-card reveal">
+            <figcaption class="chart-title">Retention, 2025 cohort</figcaption>
+            <div class="ring-wrap">
+              <svg viewBox="0 0 120 120" class="ring" aria-hidden="true">
+                <circle cx="60" cy="60" r="50" class="ring-track"/>
+                <circle cx="60" cy="60" r="50" class="ring-fill" pathLength="100" stroke-dasharray="22.62 100"/>
+              </svg>
+              <div class="ring-value"><span class="big">22.62%</span><span class="small">6.99% in 2024</span></div>
+            </div>
+            <p class="chart-note">1,759 returning users out of the 2025 cohort.</p>
+          </figure>
+
+          <!-- Funnel -->
+          <figure class="card funnel-card reveal">
+            <figcaption class="chart-title">School acquisition on Instantly</figcaption>
+            <ol class="funnel">
+              <li style="--w:100%"><span class="fn-num count" data-count="2682">2,682</span><span class="fn-lbl">leads emailed</span></li>
+              <li style="--w:66%"><span class="fn-num count" data-count="1762">1,762</span><span class="fn-lbl">unique schools reached</span></li>
+              <li style="--w:24%"><span class="fn-num count" data-count="14">14</span><span class="fn-lbl">form fills</span></li>
+              <li style="--w:14%"><span class="fn-num count" data-count="4">4</span><span class="fn-lbl">registered schools</span></li>
+            </ol>
+          </figure>
+
+          <!-- Headline stats -->
+          <div class="stat-grid reveal">
+            <div class="card stat"><span class="stat-num count" data-count="2044">2,044</span><span class="stat-lbl">returning users across cohorts</span></div>
+            <div class="card stat"><span class="stat-num">3.95x</span><span class="stat-lbl">ROAS on Ringg.AI calling</span></div>
+            <div class="card stat"><span class="stat-num">21.48x</span><span class="stat-lbl">newsletter attributed ROAS (campaign-level)</span></div>
+            <div class="card stat"><span class="stat-num count" data-count="197979">197,979</span><span class="stat-lbl">ambassador reel views across two cohorts</span></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Career</span>
+          <h2 class="display" id="experience-title">Career Experience</h2>
+        </header>
+
+        <div class="tabs" aria-label="Filter experience">
+          <button class="tab" type="button" aria-pressed="true" data-tab="all">All</button>
+          <button class="tab" type="button" aria-pressed="false" data-tab="growth">Growth</button>
+          <button class="tab" type="button" aria-pressed="false" data-tab="retention">Retention</button>
+          <button class="tab" type="button" aria-pressed="false" data-tab="content">Content</button>
+          <button class="tab" type="button" aria-pressed="false" data-tab="ai">AI calling</button>
+        </div>
+
+        <ul class="exp-list">
+          <li class="exp-card" data-tags="growth retention content ai">
+            <div class="exp-logo"><img src="logos/nfo.png" alt="" width="64" height="64" data-logo data-logo-alt="N"></div>
+            <div class="exp-body">
+              <div class="exp-top">
+                <h3>National Finance Olympiad / Jobsity</h3>
+                <span class="date">Approx. Jul 2025 – Oct 2026</span>
+              </div>
+              <p class="role">Content, growth and lifecycle marketing · Full-time</p>
+              <p>Owned retention across email, WhatsApp and AI calling, the weekly newsletter, Instagram, influencer and ambassador programmes, website and landing-page content, and school acquisition on Instantly.</p>
+              <p>Content lead and point of contact for the PR agency, a video-editing agency and two Meta ad agencies. I reviewed brand-partner copy, wrote event and campaign collateral, and ran segmentation and campaigns in WebEngage with SQL work on order and registration data.</p>
+              <ul class="tags"><li>Retention</li><li>Growth</li><li>Content</li><li>AI calling</li><li>Community</li></ul>
+              <details>
+                <summary>What the work looks like</summary>
+                <ul>
+                  <li>Hired and managed content writers, interns and a Hindi translator.</li>
+                  <li>Ran an alumni and testimonial campaign delegated to interns.</li>
+                  <li>Worked on affiliate-led school growth, coaching-centre prospecting, Odisha institutional outreach support and a teacher appreciation and acquisition pilot.</li>
+                  <li>Took over Instagram at roughly 4,500–5,000 followers, managed two interns, and saw some paid influencer videos reach around one million views.</li>
+                </ul>
+              </details>
+            </div>
+          </li>
+
+          <li class="exp-card" data-tags="content">
+            <div class="exp-logo"><img src="logos/element-k.png" alt="" width="64" height="64" data-logo data-logo-alt="E"></div>
+            <div class="exp-body">
+              <div class="exp-top">
+                <h3>Element K</h3>
+                <span class="date">2022 – 2025</span>
+              </div>
+              <p class="role">Content Writer (Team Lead) · Full-time</p>
+              <p>Wrote and edited 250+ blogs across academic, marketing and IT topics, plus 15+ case studies and other technical content, and worked on content for 30+ client websites.</p>
+              <ul class="tags"><li>Content</li><li>SEO</li><li>AI tools</li></ul>
+              <details>
+                <summary>What the work looks like</summary>
+                <ul>
+                  <li>Wrote SEO content, with most website content reaching top search positions for target keywords.</li>
+                  <li>Used ChatGPT, Bard and Bing, and developed prompts for search-ranking content.</li>
+                  <li>Led a team of content writers, giving feedback and improving quality.</li>
+                </ul>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-tint" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Projects</span>
+          <h2 class="display" id="projects-title">Recent Projects</h2>
+          <p class="section-sub">Programmes and products I ran, each with its visual and the numbers from it.</p>
+        </header>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-ai" role="img" aria-label="Placeholder image: Ringg.AI call flow"><span>Placeholder · call flow visual</span></div>
+            <div class="project-body">
+              <p class="kicker">AI calling · 2025–26</p>
+              <h3>Ringg.AI retention voice agent</h3>
+              <p>"Neha" and "Neha V2" handle identity detection, parent-or-student branching, objections and WhatsApp consent. Post-call classification feeds human follow-up.</p>
+              <dl class="stats">
+                <div><dt>Calls attempted</dt><dd>1,635</dd></div>
+                <div><dt>Connected</dt><dd>575</dd></div>
+                <div><dt>Conversions</dt><dd>126</dd></div>
+                <div><dt>ROAS</dt><dd>3.95x</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-email" role="img" aria-label="Placeholder image: newsletter header"><span>Placeholder · newsletter header</span></div>
+            <div class="project-body">
+              <p class="kicker">Content · 21 campaigns</p>
+              <h3>Newsletter programme</h3>
+              <p>Strategy and editorial leadership, managing junior writers across the weekly send.</p>
+              <dl class="stats">
+                <div><dt>Emails sent</dt><dd>1.10M+</dd></div>
+                <div><dt>Weighted open rate</dt><dd>18.1%</dd></div>
+                <div><dt>Reads</dt><dd>195.8K</dd></div>
+                <div><dt>Attributed ROAS</dt><dd>21.48x</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-retain" role="img" aria-label="Placeholder image: WhatsApp retention flow"><span>Placeholder · WhatsApp flow</span></div>
+            <div class="project-body">
+              <p class="kicker">Retention · 2024 and 2025 cohorts</p>
+              <h3>WhatsApp and email retention</h3>
+              <p>Segmentation and campaigns across email and WhatsApp in WebEngage for two NFO cohorts.</p>
+              <dl class="stats">
+                <div><dt>IR base</dt><dd>11,858</dd></div>
+                <div><dt>Returning users</dt><dd>2,044</dd></div>
+                <div><dt>Retention (2025)</dt><dd>22.62%</dd></div>
+                <div><dt>Blended ROAS</dt><dd>2.96x</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-school" role="img" aria-label="Placeholder image: school outreach email"><span>Placeholder · outreach email</span></div>
+            <div class="project-body">
+              <p class="kicker">Growth · July–August</p>
+              <h3>School acquisition on Instantly</h3>
+              <p>Cold-email sequences, school data cleaning, deliverability monitoring and reporting, running in roughly one month.</p>
+              <dl class="stats">
+                <div><dt>Leads emailed</dt><dd>2,682</dd></div>
+                <div><dt>Unique schools reached</dt><dd>1,762</dd></div>
+                <div><dt>Form fills</dt><dd>14</dd></div>
+                <div><dt>Registered schools</dt><dd>4</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-ambassador" role="img" aria-label="Placeholder image: ambassador reel"><span>Placeholder · ambassador reel</span></div>
+            <div class="project-body">
+              <p class="kicker">Community · two cohorts</p>
+              <h3>Brand Ambassador Programme</h3>
+              <p>Recruitment, onboarding, parental consent and contracts, content guidelines, stipends and tracking on Instagram.</p>
+              <dl class="stats">
+                <div><dt>Ambassadors</dt><dd>18</dd></div>
+                <div><dt>Reels</dt><dd>84</dd></div>
+                <div><dt>Total views</dt><dd>197,979</dd></div>
+                <div><dt>Highest reel</dt><dd>70,700</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="img-ph ph-books" role="img" aria-label="Placeholder image: guidebook cover"><span>Placeholder · guidebook cover</span></div>
+            <div class="project-body">
+              <p class="kicker">Educational products · NFO</p>
+              <h3>Guidebooks, Hindi edition and Stadia sessions</h3>
+              <p>NFO guidebooks for Grades 5–12 and a new Grades 1–4 series. A Hindi edition of a women's personal finance book, completed and launched, and recorded sessions on the Stadia app.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK PLACEHOLDERS -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Selected work</span>
+          <h2 class="display" id="work-title">Visual work, placeholders for now</h2>
+          <p class="section-sub">These slots take real campaign visuals, creative and book covers. Replace each one with an image in <code>assets/work/</code>.</p>
+        </header>
+        <div class="gallery">
+          <figure class="gallery-item"><div class="img-ph ph-g1" aria-hidden="true"><span>Placeholder · 1:1 campaign creative</span></div><figcaption>Instagram campaign</figcaption></figure>
+          <figure class="gallery-item"><div class="img-ph ph-g2" aria-hidden="true"><span>Placeholder · reel still</span></div><figcaption>Ambassador reel</figcaption></figure>
+          <figure class="gallery-item"><div class="img-ph ph-g3" aria-hidden="true"><span>Placeholder · book cover</span></div><figcaption>Guidebook series</figcaption></figure>
+          <figure class="gallery-item"><div class="img-ph ph-g4" aria-hidden="true"><span>Placeholder · landing page</span></div><figcaption>Landing page and CRO</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE OF WORKING / TOOLS -->
+    <section class="section section-tint" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Tools &amp; skills</span>
+          <h2 class="display" id="skills-title">The toolkit I work in</h2>
+        </header>
+        <div class="marquee marquee-plain" aria-hidden="true">
+          <div class="marquee-track slow">
+            <span>WebEngage</span><span>Instantly</span><span>Meta Ads</span><span>Instagram</span><span>Ringg.AI</span><span>Bolna AI</span><span>Sarvam AI</span><span>SQL</span><span>PostgreSQL</span><span>Framer</span><span>Google Sheets</span><span>ChatGPT</span>
+            <span>WebEngage</span><span>Instantly</span><span>Meta Ads</span><span>Instagram</span><span>Ringg.AI</span><span>Bolna AI</span><span>Sarvam AI</span><span>SQL</span><span>PostgreSQL</span><span>Framer</span><span>Google Sheets</span><span>ChatGPT</span>
+          </div>
+        </div>
+        <div class="skill-grid">
+          <div class="card skill-card reveal"><h3>Growth &amp; CRM</h3><p>WebEngage segmentation, Instantly cold email, Meta Ads, Instagram and Facebook.</p></div>
+          <div class="card skill-card reveal"><h3>AI tools</h3><p>Ringg.AI and Bolna AI for calling, Sarvam AI for translation, and ChatGPT, Bard and Bing for search-ranking content.</p></div>
+          <div class="card skill-card reveal"><h3>Data &amp; web</h3><p>SQL and PostgreSQL on order and registration data, Google Sheets, Framer, website CMS and the Stadia app.</p></div>
+          <div class="card skill-card reveal"><h3>Editorial &amp; publishing</h3><p>Editing and SEO content, APA-style citations, and ISBN and registration processes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINDSET -->
+    <section class="section" id="mindset" aria-labelledby="mindset-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">How I think</span>
+          <h2 class="display" id="mindset-title">Content and design, measured by the people it reaches</h2>
+        </header>
+        <div class="mindset-grid">
+          <div class="mind reveal"><span class="mind-num">01</span><h3>Segment before you send</h3><p>Retention moved most when the cohort was the unit, not the blast.</p></div>
+          <div class="mind reveal"><span class="mind-num">02</span><h3>Keep a human in the loop</h3><p>The AI caller classifies and books, and people handle what a call cannot settle.</p></div>
+          <div class="mind reveal"><span class="mind-num">03</span><h3>Own the brief to the review</h3><p>Strategy, setup, execution, approval, tracking and iteration sit with one owner.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 class="display" id="about-title">Where I'm headed</h2>
+          <p>Expanding the Ringg.AI retention work beyond its original use case. I am targeting growth and lifecycle, AI and growth, and content and product roles.</p>
+        </div>
+        <div class="card timeline-card reveal">
+          <div class="tl-item"><span class="tl-dot"></span><div><strong>National Finance Olympiad / Jobsity</strong><span>Approx. Jul 2025 – Oct 2026 · Content, growth and lifecycle marketing</span></div></div>
+          <div class="tl-item"><span class="tl-dot"></span><div><strong>Element K</strong><span>2022 – 2025 · Content Writer (Team Lead)</span></div></div>
+          <div class="tl-item"><span class="tl-dot muted"></span><div><strong>Education &amp; certifications</strong><span>To be added</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-tint" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-box">
+        <span class="eyebrow">Contact</span>
+        <h2 class="display" id="contact-title">Let's work together</h2>
+        <p>Contact details are still to be added.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Georgy Thomas · Content strategy, creative direction, growth and lifecycle marketing</p>
+      <p>© 2026 Georgy Thomas. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
